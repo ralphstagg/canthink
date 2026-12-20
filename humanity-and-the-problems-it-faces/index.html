@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Humanity and the Problems It Faces &mdash; Can't Think</title>
-<meta name="description" content="Plain-language, sourced looks at the hard problems people actually face &mdash; crime, health, poverty, and the rest &mdash; with the data laid out and the spin stripped away.">
+<meta name="description" content="Plain-language, sourced looks at the hard problems people actually face &mdash; racism and taught hate, crime, health, poverty, and the rest &mdash; with the data laid out and the spin stripped away.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../fact-sheet.css">
@@ -24,6 +24,18 @@
   .entry-card .ec-title{font-family:'Fraunces', serif; font-size:1.4rem; font-weight:600; margin-bottom:8px;}
   .entry-card .ec-desc{font-size:.9rem; color:var(--ink-soft); margin-bottom:16px;}
   .entry-card .ec-arrow{font-size:1rem; color:var(--gold); font-weight:600;}
+
+  /* MULTI-PART ENTRY (two linked parts in one tile) */
+  .entry-card.ec-multi{display:block;}
+  .entry-card.ec-multi .ec-links{display:flex; flex-direction:column; gap:10px;}
+  .entry-card.ec-multi .ec-part{
+    display:block; text-decoration:none; color:var(--gold); font-weight:600; font-size:.95rem;
+  }
+  .entry-card.ec-multi .ec-part:hover{text-decoration:underline;}
+  .entry-card.ec-multi .ec-part .ec-part-label{
+    display:block; font-size:.72rem; font-weight:700; text-transform:uppercase; letter-spacing:.03em;
+    color:var(--ink-faint); margin-bottom:2px;
+  }
 </style>
 </head>
 <body>
@@ -38,7 +50,7 @@
 <div class="hero">
   <div class="eyebrow">Section</div>
   <h1>Humanity and the Problems It Faces&hellip;</h1>
-  <p class="sub">Crime, cruelty, poverty, the way we treat each other &mdash; the hard stuff gets talked about in slogans more often than in honest numbers or honest reckoning. These pages try to do the opposite: lay out what&rsquo;s actually broken, what the evidence shows about why, and what it might take for humanity to evolve past it.</p>
+  <p class="sub">Racism and taught hate, crime, cruelty, poverty, the way we treat each other &mdash; the hard stuff gets talked about in slogans more often than in honest numbers or honest reckoning. These pages try to do the opposite: lay out what&rsquo;s actually broken, what the evidence shows about why, and what it might take for humanity to evolve past it.</p>
 </div>
 
 <div class="section">
@@ -59,6 +71,20 @@
         <div class="ec-desc">Why empaths struggle in a culture of incivility, what the research says about the toll of absorbing other people&rsquo;s emotions, and why that trait may be exactly what we&rsquo;re short on.</div>
         <div class="ec-arrow">Read the page &rarr;</div>
       </a>
+
+      <div class="entry-card ec-multi">
+        <div class="ec-kicker">Racism &amp; taught hate &middot; Dec. 20, 2026</div>
+        <div class="ec-title">The Long Fight: Black Freedom in America</div>
+        <div class="ec-desc">400 years of the Black freedom struggle, the violent or legal backlash that followed every gain, what critics of today&rsquo;s anti-racism efforts actually argue, and concrete things white readers can do. In two parts.</div>
+        <div class="ec-links">
+          <a class="ec-part" href="the-long-fight-part-1-how-we-got-here.html">
+            <span class="ec-part-label">Part 1</span>How We Got Here &rarr;
+          </a>
+          <a class="ec-part" href="the-long-fight-part-2-where-we-are-and-what-we-can-do.html">
+            <span class="ec-part-label">Part 2</span>Where We Are and What We Can Do &rarr;
+          </a>
+        </div>
+      </div>
     </div>
 
     <div class="note-box">
