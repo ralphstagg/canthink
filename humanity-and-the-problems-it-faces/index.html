@@ -25,17 +25,18 @@
   .entry-card .ec-desc{font-size:.9rem; color:var(--ink-soft); margin-bottom:16px;}
   .entry-card .ec-arrow{font-size:1rem; color:var(--gold); font-weight:600;}
 
-  /* MULTI-PART ENTRY (two linked parts in one tile) */
-  .entry-card.ec-multi{display:block;}
-  .entry-card.ec-multi .ec-links{display:flex; flex-direction:column; gap:10px;}
-  .entry-card.ec-multi .ec-part{
-    display:block; text-decoration:none; color:var(--gold); font-weight:600; font-size:.95rem;
+  /* SPLIT ENTRY (own tile per part, with a link to the other part) */
+  .entry-card.ec-split{padding:0;}
+  .entry-card.ec-split:hover{border-color:var(--line); transform:none;}
+  .entry-card.ec-split .ec-split-main{
+    display:block; padding:26px 24px 16px; text-decoration:none; color:var(--ink);
   }
-  .entry-card.ec-multi .ec-part:hover{text-decoration:underline;}
-  .entry-card.ec-multi .ec-part .ec-part-label{
-    display:block; font-size:.72rem; font-weight:700; text-transform:uppercase; letter-spacing:.03em;
-    color:var(--ink-faint); margin-bottom:2px;
+  .entry-card.ec-split .ec-split-main:hover .ec-title{color:var(--gold);}
+  .entry-card.ec-split .ec-other-part{
+    display:block; padding:12px 24px; border-top:1px solid var(--line);
+    text-decoration:none; color:var(--ink-soft); font-weight:600; font-size:.85rem;
   }
+  .entry-card.ec-split .ec-other-part:hover{color:var(--gold); text-decoration:underline;}
 </style>
 </head>
 <body>
@@ -72,18 +73,24 @@
         <div class="ec-arrow">Read the page &rarr;</div>
       </a>
 
-      <div class="entry-card ec-multi">
-        <div class="ec-kicker">Racism &amp; taught hate &middot; Dec. 20, 2026</div>
-        <div class="ec-title">The Long Fight: Black Freedom in America</div>
-        <div class="ec-desc">400 years of the Black freedom struggle, the violent or legal backlash that followed every gain, what critics of today&rsquo;s anti-racism efforts actually argue, and concrete things white readers can do. In two parts.</div>
-        <div class="ec-links">
-          <a class="ec-part" href="the-long-fight-part-1-how-we-got-here.html">
-            <span class="ec-part-label">Part 1</span>How We Got Here &rarr;
-          </a>
-          <a class="ec-part" href="the-long-fight-part-2-where-we-are-and-what-we-can-do.html">
-            <span class="ec-part-label">Part 2</span>Where We Are and What We Can Do &rarr;
-          </a>
-        </div>
+      <div class="entry-card ec-split">
+        <a class="ec-split-main" href="the-long-fight-part-1-how-we-got-here.html">
+          <div class="ec-kicker">Racism &amp; taught hate &middot; Dec. 20, 2026 &middot; Part 1 of 2</div>
+          <div class="ec-title">The Long Fight, Part 1: How We Got Here</div>
+          <div class="ec-desc">A sourced walk through the Black freedom struggle in America from 1619 to 1968, and the violent or legal backlash that followed every gain.</div>
+          <div class="ec-arrow">Read the page &rarr;</div>
+        </a>
+        <a class="ec-other-part" href="the-long-fight-part-2-where-we-are-and-what-we-can-do.html">Continue to Part 2: Where We Are and What We Can Do &rarr;</a>
+      </div>
+
+      <div class="entry-card ec-split">
+        <a class="ec-split-main" href="the-long-fight-part-2-where-we-are-and-what-we-can-do.html">
+          <div class="ec-kicker">Racism &amp; taught hate &middot; Dec. 20, 2026 &middot; Part 2 of 2</div>
+          <div class="ec-title">The Long Fight, Part 2: Where We Are and What We Can Do</div>
+          <div class="ec-desc">Mass incarceration, the rollback of voting rights, and the gaps in wealth and health that remain since the Civil Rights Act &mdash; plus what white readers can do.</div>
+          <div class="ec-arrow">Read the page &rarr;</div>
+        </a>
+        <a class="ec-other-part" href="the-long-fight-part-1-how-we-got-here.html">&larr; Start with Part 1: How We Got Here</a>
       </div>
     </div>
 
